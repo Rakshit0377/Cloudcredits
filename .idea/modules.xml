@@ -2,7 +2,9 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/LibraryManagementSystem.iml" filepath="$PROJECT_DIR$/LibraryManagementSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Cloudcredits.iml" filepath="$PROJECT_DIR$/.idea/Cloudcredits.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ElectricityBillingSystem/ElectricityBillingSystem.iml" filepath="$PROJECT_DIR$/ElectricityBillingSystem/ElectricityBillingSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LibraryManagementSystem/LibraryManagementSystem.iml" filepath="$PROJECT_DIR$/LibraryManagementSystem/LibraryManagementSystem.iml" />
     </modules>
   </component>
 </project>
